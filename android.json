@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.2",
+  "notes": "1. 顶部新增「检查更新」，可下载并安装新版本；2. 修复目录分页与章节标题识别",
+  "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener.apk"
+}
