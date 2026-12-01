@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
-  "notes": "1. 修复目录分页识别不全、书名误取站点 logo；2. 正文剔除顶部工具栏与重复的分页标记；3. 书库新增「原站」按钮，可直接跳转原始网站",
+  "versionCode": 4,
+  "versionName": "1.0.4",
+  "notes": "1. 书库显示缺章数量与下载进度；2. 「续传」会自动补齐中断缺失的章节",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener.apk"
 }
