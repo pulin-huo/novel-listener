@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "notes": "首个公开版本：目录分页抓取、离线书库、听书、单本更新、脚本自更新",
+  "version": "1.2.1",
+  "notes": "1. 修复手机站点目录分页只识别第一页（有的书只出 28 章）；2. 书名/章名不再误取站点 logo；3. 粘贴章内第 2 页链接可直接定位到该章；4. 正文剔除隐藏工具栏与重复的分页标记；5. 解析目录时显示已找到的章节数；6. 书库卡片新增「原站」按钮",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener-web.zip"
 }
