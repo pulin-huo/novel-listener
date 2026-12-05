@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "notes": "1. 书库显示缺章数量与下载进度；2. 「续传」会自动补齐中断缺失的章节",
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "notes": "1. 修复部分站点正文混入站点导航（首页、书名、我的书架等）；2. 其余同 1.0.4：书库显示缺章数量、续传补齐缺失章节",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener.apk"
 }
