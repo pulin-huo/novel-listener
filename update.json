@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
-  "notes": "1. 修复部分站点正文混入「首页/书名/我的书架/返回目录」等站点导航（新增 txt 正文容器识别与容器收紧逻辑）；2. 其余与前版一致：书库下载进度、缺章续传、目录顶部补全缺失",
+  "version": "1.2.8",
+  "notes": "1. 支持前端路由站（形如 https://x/#/book/593/1.html）的目录与正文；2. 支持「正在验证浏览器」页面的 cookie 校验（如 gjwfx.com）；3. 目录识别补全「1.狐妖月见」这类点号编号及无编号章节；4. 修复章内分页不跟随的问题（shoujix 等站只抓到第一页）；5. 过滤「请点击下一页继续阅读」等站点提示语",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener-web.zip"
 }
