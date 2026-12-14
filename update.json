@@ -1,5 +1,5 @@
 {
-  "version": "1.2.8",
-  "notes": "1. 支持前端路由站（形如 https://x/#/book/593/1.html）的目录与正文；2. 支持「正在验证浏览器」页面的 cookie 校验（如 gjwfx.com）；3. 目录识别补全「1.狐妖月见」这类点号编号及无编号章节；4. 修复章内分页不跟随的问题（shoujix 等站只抓到第一页）；5. 过滤「请点击下一页继续阅读」等站点提示语",
+  "version": "1.2.10",
+  "notes": "1. 新增网页版按章节范围导出：正文导出为离线阅读 HTML，语音合并为单个 mp3，手机浏览器可直接下载；2. 支持 350zw 等站点：自动改用手机 UA 并自动通过「安全验证」指纹页；3. 支持 /indexlist/216266/2/ 这类目录分页；4. 分页目录按站点页码顺序拼接，修复部分小说章节乱序",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener-web.zip"
 }
