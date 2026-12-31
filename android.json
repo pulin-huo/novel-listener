@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.12",
-  "notes": "1. 目录分页优先使用页面自带的完整页码表，按页码逐页抓取，不再跳页；2. 某页返回空内容时自动更换尾斜杠重试并跳过，修复 ukbtl 等站点只识别前几百章；3. 同步网页版最新的章节识别与正文清洗规则",
+  "versionCode": 14,
+  "versionName": "1.0.14",
+  "notes": "1. 同步网页版解码修复：GBK 页面夹带异编码字节时不再整章乱码；2. 过滤正文中的乱码残行与站点防盗标记行（如「地址：\\\\」），标题去掉「正文」前缀",
   "url": "https://raw.githubusercontent.com/pulin-huo/novel-listener/main/novel-listener.apk"
 }
